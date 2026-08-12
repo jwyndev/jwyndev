@@ -5,11 +5,11 @@ export const skills = [
   },
   {
     category: "Frameworks",
-    items: ["React", "Node.js", "Flask", "JUnit", "WordPress", "Material-UI", "FastAPI"],
+    items: ["React", "Node.js", "JUnit", "WordPress", "FastAPI"],
   },
   {
     category: "Developer Tools",
-    items: ["Git", "Firebase", "VS Code", "Visual Studio", "PyCharm", "Eclipse"],
+    items: ["Git", "Firebase", "VS Code", "PyCharm", "Eclipse"],
   },
   {
     category: "Libraries",

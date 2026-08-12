@@ -189,6 +189,7 @@ section.block{padding:76px 0;border-bottom:1px solid var(--border);}
 }
 .proj-card .card-top{margin-bottom:2px;}
 .proj-card .tag{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);background:var(--rust-soft);padding:4px 8px;border-radius:2px;}
+.proj-links{display:flex;align-items:center;gap:14px;}
 .proj-link{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--rust);}
 .proj-link:hover{text-decoration:underline;}
 

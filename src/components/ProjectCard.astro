@@ -29,8 +29,13 @@ const delay = index * 80;
 
   <div class="card-foot" style="border-top:none;padding-top:0;">
     <span class="dates">{item.dates}</span>
-    {item.link && (
-      <a class="proj-link" href={item.link} target="_blank" rel="noopener">View →</a>
-    )}
+    <div class="proj-links">
+      {item.certLink && (
+        <a class="proj-link" href={item.certLink} target="_blank" rel="noopener">Certificate ↗</a>
+      )}
+      {item.link && (
+        <a class="proj-link" href={item.link} target="_blank" rel="noopener">View →</a>
+      )}
+    </div>
   </div>
 </div>

@@ -4,7 +4,7 @@
 export const site = {
   name: "Jimmy Nguyen",
   initials: "JN",
-  tagline: "Résumé & Portfolio",
+  tagline: "Portfolio",
   email: "jnguye79@gmail.com",
   linkedin: "https://www.linkedin.com/in/jnguye79/",
   github: "https://github.com/jnguye79",
@@ -15,12 +15,12 @@ export const site = {
     eyebrowRight: "Index 001",
     headline:
       "I turn messy data into reliable systems — and I'm building the skills to help secure them next.",
-    lead: "Data & survey operations analyst with a B.S. in Information Science (Data Science concentration) from the University of Maryland. Currently deepening my skills in cybersecurity and security-minded data engineering while managing large-scale research operations at Collage Group.",
+    lead: "Data & survey operations analyst with a B.S. in Information Science (Data Science concentration) from the University of Maryland. Most recent experience pertains to managing large-scale research operations at Collage Group.",
     quote:
       '"Decisions make themselves when you have enough data." — a philosophy I carry from analytics into security.',
-    createdLine: "Based in Maryland · Open to data & security roles",
-    role: "Data & Survey Operations Analyst — Moving Into Security",
+    createdLine: "Based in Maryland ·",
+    role: "Data & Survey Operations Analyst",
   },
 
-  coreToolkit: ["Python", "SQL", "Snowflake", "Tableau", "React", "Figma"],
+  coreToolkit: ["Excel", "Python", "SQL", "Snowflake", "AWS S3", "Figma"],
 };

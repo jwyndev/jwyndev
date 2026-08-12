@@ -46,6 +46,7 @@ export const projects = [
       "Redesigned the College of Information Studies site to map each major to real job roles — the skills, courses, and clubs each path needs. Won 1st place among UXTerps Makeathon teams at UMD.",
     dates: "Mar 2023",
     link: "https://github.com/jnguye79/Makeathon2023",
+    certLink: "/ischool-1st-place.pdf",
     story: [
       "New Information Science students had one recurring question the college's site didn't answer well: beyond a list of job titles, what skills, courses, and clubs should I actually pursue for a given role?",
       "We redesigned the page to map each major to real job paths, with a sample resume at the bottom. It won 1st place among UXTerps Makeathon teams, with Claudia Aguilar and Omena Aboagye on the team.",
