@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import "aos/dist/aos.css";
+import Analytics from "@vercel/analytics/astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 
@@ -21,11 +22,11 @@ const { title, description } = Astro.props;
       rel="stylesheet"
     />
     <!--
-      Vercel Web Analytics: activates automatically once this site is deployed
-      on Vercel and Analytics is enabled in the project dashboard. Harmless
-      (silently no-ops) on any other host.
+      Vercel Web Analytics: starts reporting automatically once this site is
+      deployed on Vercel and Analytics is enabled in the project dashboard.
+      Harmless no-op on any other host.
     -->
-    <script defer src="/_vercel/insights/script.js"></script>
+    <Analytics />
   </head>
   <body>
     <Header />
