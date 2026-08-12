@@ -1,0 +1,19 @@
+---
+const { item, index } = Astro.props;
+const idx = String(index + 1).padStart(2, "0");
+const delay = index * 100;
+const capIcon = '<path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/>';
+---
+
+<div class="edu-card" data-aos="fade-up" data-aos-delay={delay || undefined}>
+  <div class="card-top" style="margin-bottom:14px;">
+    <div class="icon-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" set:html={capIcon} />
+    </div>
+    <span class="card-idx">{idx}</span>
+  </div>
+  <div class="card-title">{item.school}</div>
+  <div class="card-sub" style="margin-bottom:10px;">{item.location}</div>
+  <p style="font-size:13.5px;">{item.detail}</p>
+  <div class="card-foot"><span class="loc">{item.degreeLabel}</span><span class="dates">{item.dates}</span></div>
+</div>

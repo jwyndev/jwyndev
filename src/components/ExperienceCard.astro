@@ -1,0 +1,23 @@
+---
+const { item, index } = Astro.props;
+const idx = String(index + 1).padStart(2, "0");
+const delay = index * 100;
+---
+
+<div class="card" data-aos="fade-up" data-aos-delay={delay || undefined}>
+  <div class="card-top">
+    <div class="icon-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" set:html={item.icon} />
+    </div>
+    <span class="card-idx">{idx}</span>
+  </div>
+  <span class="card-cat">{item.category}</span>
+  <div>
+    <div class="card-title">{item.title}</div>
+    <div class="card-sub">{item.company} · {item.location}</div>
+  </div>
+  <ul class="card-list">
+    {item.bullets.map((bullet) => <li>{bullet}</li>)}
+  </ul>
+  <div class="card-foot"><span class="loc">{item.location}</span><span class="dates">{item.dates}</span></div>
+</div>

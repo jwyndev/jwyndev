@@ -1,0 +1,11 @@
+---
+const { item, index } = Astro.props;
+const delay = (index % 3) * 80;
+---
+
+<div class="skill-card" data-aos="fade-up" data-aos-delay={delay || undefined}>
+  <h3>{item.category}</h3>
+  <div class="pill-row">
+    {item.items.map((skill) => <span class="pill">{skill}</span>)}
+  </div>
+</div>

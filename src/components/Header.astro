@@ -1,0 +1,43 @@
+---
+import { site } from "../data/site.js";
+---
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-badge">{site.initials}</div>
+      <div class="brand-text">
+        <span class="brand-name">{site.name}</span>
+        <span class="brand-tag">{site.tagline}</span>
+      </div>
+    </div>
+    <nav>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <!--
+        No résumé-download link on purpose: a linked PDF would be publicly
+        fetchable by anyone, and most résumé templates (including the one
+        this site was built from) list a personal phone number. Point this
+        at a sanitized PDF (phone number removed) once you have one, or
+        leave it as a contact CTA like it is now.
+      -->
+      <a href={`mailto:${site.email}`} class="btn btn-primary btn-sm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          ><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"
+          ></path></svg
+        >
+        Email Me
+      </a>
+      <button class="menu-btn" aria-label="Menu"
+        ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          ><path d="M4 6h16M4 12h16M4 18h16"></path></svg
+        ></button
+      >
+    </nav>
+  </div>
+</header>
