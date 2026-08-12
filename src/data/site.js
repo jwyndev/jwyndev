@@ -17,7 +17,7 @@ export const site = {
       "I turn messy data into reliable systems — and I'm building the skills to help secure them next.",
     lead: "Data & survey operations analyst with a B.S. in Information Science (Data Science concentration) from the University of Maryland. Most recent experience pertains to managing large-scale research operations at Collage Group.",
     quote:
-      '"Decisions make themselves when you have enough data." — a philosophy I carry from analytics into security.',
+      '"Decisions make themselves when you have enough data." — a philosophy I carry',
     createdLine: "Based in Maryland ·",
     role: "Data & Survey Operations Analyst",
   },
