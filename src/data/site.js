@@ -22,5 +22,5 @@ export const site = {
     role: "Data & Survey Operations Analyst",
   },
 
-  coreToolkit: ["Excel", "Python", "SQL", "Snowflake", "AWS S3", "Figma"],
+  coreToolkit: ["Excel", "Python", "SQL", "Snowflake", "AWS S3"],
 };
