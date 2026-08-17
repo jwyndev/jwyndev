@@ -40,11 +40,7 @@ import { skills } from "../data/skills.js";
 
       <div class="profile-card" data-aos="fade-left" data-aos-delay="150">
         <div class="profile-card-head"><span>Profile</span><span class="idx">{site.initials}-01</span></div>
-        <!-- Replace this block with: <img src="/your-photo.jpg" alt={site.name} class="profile-photo" style="object-fit:cover;" /> -->
-        <div class="profile-photo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg>
-          <span>Add your photo here</span>
-        </div>
+        <img src="/profile-photo.jpg" alt={site.name} class="profile-photo" style="object-fit:cover;" />
         <div class="profile-card-foot">
           <div class="pname">{site.name}</div>
           <div class="prole">{site.hero.role}</div>

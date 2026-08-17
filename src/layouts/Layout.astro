@@ -28,6 +28,16 @@ const { title, description } = Astro.props;
       Harmless no-op on any other host.
     -->
     <Analytics />
+    <!-- Google Analytics (GA4) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-ZS84PJ7NKG"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-ZS84PJ7NKG");
+    </script>
   </head>
   <body>
     <Header />
