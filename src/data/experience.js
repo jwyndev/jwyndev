@@ -12,6 +12,7 @@ export const experience = [
     bullets: [
       "Programmed and deployed market research surveys using the Decipher survey platform.",
       "Monitored Cost Per Interview (CPI) and Incidence Rate (IR) to optimize project performance.",
+      "Applied structured quality checks to catch and disqualify an average of ~500 invalid respondents per deployment cycle, maintaining data accuracy and integrity.",
       "Built custom audience segments in Python for the client-facing platform.",
       "Updated Snowflake databases and S3 buckets for urgent audience changes and timely delivery.",
     ],
