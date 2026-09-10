@@ -10,7 +10,7 @@ export const experience = [
     location: "Bethesda, MD",
     dates: "Mar 2024 – Jul 2026",
     bullets: [
-      "Programmed and deployed market research surveys using the Decipher survey platform.",
+      "Programmed and deployed 220+ market research surveys using the Decipher survey platform.",
       "Monitored Cost Per Interview (CPI) and Incidence Rate (IR) to optimize project performance.",
       "Applied structured quality checks to catch and disqualify an average of ~500 invalid respondents per deployment cycle, maintaining data accuracy and integrity.",
       "Built custom audience segments in Python for the client-facing platform.",
