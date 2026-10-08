@@ -1,6 +1,6 @@
 # Portfolio Site
 
-This is the Astro rebuild of the single-file HTML résumé site.
+This is the Astro rebuild of the single-file HTML resume site.
 
 ## Project structure
 
